@@ -131,6 +131,7 @@ A curated list of awesome AI coding frameworks, workflows, patterns, tools and m
 
 - [agent-rules](https://github.com/steipete/agent-rules): Rules and knowledge to work better with agents such as Claude Code or Cursor. ⭐ 4352 `🔤 Shell`
 - [Backlog.md](https://github.com/MrLesk/Backlog.md): Manage project collaboration between humans and AI Agents in a git ecosystem. ⭐ 3221 `🔤 TypeScript`
+- [ProPR](https://github.com/integry/propr): Runs coding agents in parallel in separate Docker containers and Git worktrees and turns labeled GitHub issues into reviewable pull requests. ⭐ 52 `🔤 TypeScript`
 
 ## Development Tools & Utilities
 
